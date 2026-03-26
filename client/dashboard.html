@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard">
+  <h1>Dashboard</h1>
+
+  <!-- 👤 USER -->
+  <p id="username"></p>
+
+  <!-- SCORE -->
+  <div class="card">
+    <h3>Add Score</h3>
+    <input id="score" placeholder="Enter score">
+    <button onclick="addScore()">Add Score</button>
+
+    <p style="font-size: 12px; color: #94a3b8;">
+      Only latest 5 scores are stored
+    </p>
+  </div>
+
+  <!-- SCORES -->
+  <div class="card">
+    <h3>Your Scores</h3>
+    <ul id="scoreList"></ul>
+  </div>
+
+  <!-- ❤️ CHARITY -->
+  <div class="card">
+    <h3>Select Charity</h3>
+    <select id="charitySelect"></select>
+    <button onclick="selectCharity()">Save</button>
+
+    <p id="selectedCharity" style="color: #38bdf8;"></p>
+  </div>
+
+  <!-- 💳 SUBSCRIPTION -->
+  <div class="card">
+    <h3>Subscription</h3>
+
+    <button onclick="subscribe('monthly')">Monthly</button>
+    <button onclick="subscribe('yearly')">Yearly</button>
+
+    <p id="subStatus"></p>
+  </div>
+
+  <!-- 💰 PRIZE -->
+  <div class="card">
+    <h3>Prize Pool</h3>
+    <p>Total Pool: ₹1000</p>
+    <p>5 Match: ₹400</p>
+    <p>4 Match: ₹350</p>
+    <p>3 Match: ₹250</p>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
